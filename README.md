@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+I am Kaloyan, currently studying Software Engineering at Sofia University, based in Sofia, Bulgaria.
+I have extensive knowledge in C++ programming - most notable taken courses are Introduction to Programming,
+Object-oriented programming and Structures of Data and Algorithms.
+I am also familiar with Unix operating systems - Operating systems course, where we did a lot of Shell scripting and programming in C.
+I have obtained extensive knowledge in Software Architectures and the process of Software Engineering - in a course given in FMI I made a whole documentation with UML diagrams about complicated IoT sensor system.
+Interested in the mathematically-oriented programming fields and have knowledge of mathematical concepts essential for programming(such as boolean algebra and graph theory)
+
+In my profile I have shared some interesting tasks that challenged me during my studies and some projects.
 <!--
 **Kaloyan7878/Kaloyan7878** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
