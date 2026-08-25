@@ -1,13 +1,29 @@
-## Hi there 👋
+# Kaloyan
 
-I am Kaloyan, currently studying Software Engineering at Sofia University, based in Sofia, Bulgaria.
-I have extensive knowledge in C++ programming - most notable taken courses are Introduction to Programming,
-Object-oriented programming and Structures of Data and Algorithms.
-I am also familiar with Unix operating systems - Operating systems course, where we did a lot of Shell scripting and programming in C.
-I have obtained extensive knowledge in Software Architectures and the process of Software Engineering - in a course given in FMI I made a whole documentation with UML diagrams about complicated IoT sensor system.
-Interested in the mathematically-oriented programming fields and have knowledge of mathematical concepts essential for programming(such as boolean algebra and graph theory)
+Software Engineering student at **Sofia University "St. Kliment Ohridski"** (FMI), based in Sofia, Bulgaria. 
 
-In my profile I have shared some interesting tasks that challenged me during my studies and some projects.
+Interested in mathematically-oriented programming fields, systems architecture, and low-level software development.
+
+---
+
+### Core Technical Competencies
+
+* **Core Languages & Algorithms:** C++, C
+  *Introduction to Programming*, *Object-Oriented Programming (OOP)*, and *Data Structures & Algorithms (DSA)*.
+* **Systems & OS:** Unix / Linux
+  * Hands-on experience with Shell scripting, process management, and C system programming.
+* **Software Architecture & Design:**
+  * End-to-end documentation and UML modeling (e.g., system design for complex IoT sensor networks).
+* **Mathematical Foundations:**
+  * Strong knowledge of Discrete Mathematics, Boolean Algebra, and Graph Theory.
+
+---
+
+### About My GitHub Profile
+
+Here I share:
+* Solutions to challenging algorithmic and theoretical problems from my university coursework.
+* Personal and academic projects focusing on software design and architecture.
 <!--
 **Kaloyan7878/Kaloyan7878** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
