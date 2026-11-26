@@ -2,7 +2,6 @@
 
 Software Engineering student at **Sofia University "St. Kliment Ohridski"** (FMI), based in Sofia, Bulgaria. 
 
-Interested in mathematically-oriented programming fields, systems architecture, and low-level software development.
 
 ---
 
